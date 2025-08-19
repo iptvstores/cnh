@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Assessoria CNH – Regularização e Serviços</title>
+  <meta name="description" content="Assessoria especializada em serviços de CNH em todo o Brasil: renovação, 2ª via, definitiva, EAR, reciclagem, recursos de multa, cassação, suspensão, PID e muito mais. Atendimento rápido via WhatsApp." />
+  <style>
+    :root{
+      --azul:#0d6efd;--azul-esc:#0b5ed7;--verde:#198754;--verde-esc:#157347;--amarelo:#ffc107;--cinza:#f8fafc;--texto:#111827;--card:#fff;--borda:#e5e7eb;--vermelho:#dc3545;--ard:#334155;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--cinza);color:var(--texto)}
+    a{text-decoration:none;color:inherit}
+    header{background:linear-gradient(90deg,var(--azul),#2563eb);color:#fff;text-align:center;padding:32px 16px}
+    header h1{margin:0;font-size:30px;letter-spacing:.3px}
+    header p{margin:8px 0 0;opacity:.95}
+    .container{max-width:1200px;margin:0 auto;padding:20px}
+
+    /* Seções */
+    .bloco{background:var(--card);border:1px solid var(--borda);border-radius:14px;box-shadow:0 4px 10px rgba(0,0,0,.06);padding:20px;margin-bottom:24px}
+    .section-title{margin:0 0 12px 0;font-size:22px}
+    .duas-col{display:grid;grid-template-columns:1.1fr .9fr;gap:18px}
+    @media (max-width:900px){.duas-col{grid-template-columns:1fr}}
+
+    /* Cards */
+    .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+    .card{background:var(--card);border:1px solid var(--borda);border-radius:14px;box-shadow:0 3px 8px rgba(0,0,0,.07);padding:16px;transition:transform .18s ease, box-shadow .18s ease}
+    .card:hover{transform:translateY(-5px);box-shadow:0 10px 24px rgba(0,0,0,.12)}
+    .card h3{margin:0 0 6px 0;font-size:17px;color:#1e40af}
+    .card p{margin:0 0 10px 0;color:#475569}
+    .preco{font-weight:800;color:#0f766e;margin:8px 0 12px 0}
+    .botoes{display:flex;gap:8px;flex-wrap:wrap}
+    .btn{padding:7px 12px;border:none;border-radius:10px;cursor:pointer;font-size:13px;font-weight:700;transition:filter .2s ease}
+    .btn:focus{outline:2px solid #0000001a;outline-offset:2px}
+    .btn-contratar{background:var(--verde);color:#fff}
+    .btn-contratar:hover{filter:brightness(.95)}
+    .btn-prazo{background:var(--amarelo);color:#222}
+    .btn-prazo:hover{filter:brightness(.95)}
+    .popular-badge{display:inline-block;background:#10b981;color:#fff;font-size:11px;padding:4px 8px;border-radius:999px;margin-bottom:8px}
+
+    /* Modais */
+    .backdrop{display:none;position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:1000;justify-content:center;align-items:center;padding:16px}
+    .modal{background:#fff;border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.3);max-width:720px;width:100%;padding:20px;position:relative}
+    .modal h2{margin:0 0 10px 0}
+    .close-x{position:absolute;top:10px;right:14px;font-size:22px;cursor:pointer;color:#333}
+    .etapas{margin:10px 0 0 0;padding-left:18px}
+    .prazo-curto{color:green;font-weight:700}
+    .prazo-medio{color:goldenrod;font-weight:700}
+    .prazo-longo{color:darkred;font-weight:700}
+
+    /* Form de contratação */
+    .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+    .form-grid .full{grid-column:1 / -1}
+    label{font-size:12px;color:#374151;margin-bottom:4px;display:block}
+    input,select,textarea{width:100%;padding:10px;border-radius:10px;border:1px solid var(--borda)}
+    .actions{display:flex;gap:8px;justify-content:flex-end;margin-top:12px}
+    .btn-cancelar{background:var(--vermelho);color:#fff}
+    .btn-enviar{background:var(--azul);color:#fff}
+
+    footer{background:#0f172a;color:#cbd5e1;text-align:center;padding:18px;margin-top:30px}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Assessoria CNH</h1>
+    <p>Regularizamos sua CNH e cuidamos de toda a burocracia com rapidez, transparência e preço justo.</p>
+  </header>
+
+  <main class="container">
+    <section class="bloco duas-col">
+      <div>
+        <h2 class="section-title">Sobre nós</h2>
+        <p>Somos uma assessoria especializada em <strong>serviços de CNH e processos administrativos no Detran</strong> em todo o Brasil. Nosso time acompanha cada etapa do seu pedido, do protocolo à conclusão, para que você não perca tempo nem dinheiro.</p>
+        <p>Atuamos com <strong>transparência, prazos claros e atendimento humanizado via WhatsApp</strong>. Nossos preços são competitivos e comunicados de forma objetiva, sem letras miúdas.</p>
+        <h3 style="margin:14px 0 6px">Por que contratar nossa assessoria?</h3>
+        <ul style="margin:0;padding-left:18px;color:#475569;line-height:1.5">
+          <li>Equipe experiente em rotinas de Detran e CNH em vários estados.</li>
+          <li>Atendimento ágil e personalizado, do início ao fim do processo.</li>
+          <li>Prazos explicados antes da contratação e acompanhamento pelo WhatsApp.</li>
+          <li>Segurança e confidencialidade total dos seus dados.</li>
+          <li>Valores justos e competitivos, com foco em solução e resultado.</li>
+        </ul>
+      </div>
+      <div class="bloco" style="margin:0">
+        <h2 class="section-title">Fale com a nossa equipe</h2>
+        <p>Preferiu falar direto? Clique abaixo e nos chame agora no WhatsApp.</p>
+        <a class="btn btn-enviar" style="display:inline-block" href="#" onclick="abrirWhatsappDireto()">Abrir WhatsApp</a>
+        <p style="margin-top:8px;color:#475569">Número: <strong>+55 (55) 9 9826‑095</strong></p>
+      </div>
+    </section>
+
+    <!-- Serviços mais procurados -->
+    <section class="bloco">
+      <h2 class="section-title">Serviços Mais Procurados</h2>
+      <div class="cards">
+        <div class="card">
+          <span class="popular-badge">Mais procurado</span>
+          <h3>Renovação de CNH</h3>
+          <p>Agendamento, exames e emissão sem dor de cabeça.</p>
+          <div class="preco">R$ 149,90</div>
+          <div class="botoes">
+            <button class="btn btn-contratar" onclick="abrirContratar('Renovação de CNH')">Contratar</button>
+            <button class="btn btn-prazo" onclick="consultarPrazo('renovacao')">Consultar prazo</button>
+          </div>
+        </div>
+        <div class="card">
+          <span class="popular-badge">Mais procurado</span>
+          <h3>2ª Via da CNH</h3>
+          <p>Emissão rápida da segunda via.</p>
+          <div class="preco">R$ 129,90</div>
+          <div class="botoes">
+            <button class="btn btn-contratar" onclick="abrirContratar('2ª Via da CNH')">Contratar</button>
+            <button class="btn btn-prazo" onclick="consultarPrazo('2via')">Consultar prazo</button>
+          </div>
+        </div>
+        <div class="card">
+          <span class="popular-badge">Mais procurado</span>
+          <h3>CNH Definitiva</h3>
+          <p>Troca da PPD pela definitiva.</p>
+          <div class="preco">R$ 159,90</div>
+          <div class="botoes">
+            <button class="btn btn-contratar" onclick="abrirContratar('CNH Definitiva')">Contratar</button>
+            <button class="btn btn-prazo" onclick="consultarPrazo('definitiva')">Consultar prazo</button>
+          </div>
+        </div>
+        <div class="card">
+          <span class="popular-badge">Mais procurado</span>
+          <h3>Inclusão EAR</h3>
+          <p>Incluímos a observação EAR na CNH.</p>
+          <div class="preco">R$ 139,90</div>
+          <div class="botoes">
+            <button class="btn btn-contratar" onclick="abrirContratar('Inclusão EAR')">Contratar</button>
+            <button class="btn btn-prazo" onclick="consultarPrazo('ear')">Consultar prazo</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lista completa de serviços (20+) -->
+    <section class="bloco">
+      <h2 class="section-title">Todos os Serviços</h2>
+      <div class="cards">
+        <div class="card"><h3>Curso de Reciclagem EAD</h3><p>Curso homologado online com suporte.</p><div class="preco">R$ 199,90</div><div class="botoes"><button class="btn btn-contratar" onclick="abrirContratar('Curso de Reciclagem EAD')">Contratar</button><button class="btn btn-prazo" onclick="consultarPrazo('reciclagem')">Consultar prazo</button></div></div>
+        <div class="card"><h3>Regularização CNH Suspensa</h3><p>Acompanhamos todo o processo.</p><div class="preco">R$ 179,90</div><div class="botoes"><button class="btn btn-contratar" onclick="abrirContratar('Regularização CNH Suspensa')">Contratar</button><button class="btn btn-prazo" onclick="consultarPrazo('suspensa')">Consultar prazo</button></div></div>
+        <div class="card"><h3>Reabilitação (Cassação)</h3><p>Passo a passo até voltar a dirigir.</p><div class="preco">R$ 249,90</div><div class="botoes"><button class="btn btn-contratar" onclick="abrirContratar('Reabilitação (Cassação)')">Contratar</button><button class="btn btn-prazo" onclick="consultarPrazo('cassacao')">Consultar prazo</button></div></div>
+        <div class="card"><h3>Recurso de Multa</h3><p>Defesa em qualquer fase do processo.</p><div class="preco">R$ 99,90</div><div class="botoes"><button class="btn btn-contratar" onclick="abrirContratar('Recurso de Multa')">Contratar</button><button class="btn btn-prazo" onclick="consultarPrazo('multa')">Consultar prazo</button></div></div>
+        <div class="card"><h3>Defesa Prévia</h3><p>Contestação antes da aplicação da penalidade.</p><div class="preco">R$ 89,90</div><div class="botoes"><button class="btn btn-contratar" onclick="abrirContratar('Defesa Prévia')">Contratar</button><button class="btn btn-prazo" onclick="consultarPrazo('defesa')">Consultar prazo</button></div></div>
+        <div class="card"><h3>Indicação de Condutor</h3><p>Preenchimento e protocolo no prazo legal.</p><div class="preco">R$ 119,90</div><div class="botoes"><button class="btn btn-contratar" onclick="abrirContratar('Indicação de Condutor')">Contratar</button><button class="btn btn-prazo" onclick="consultarPrazo('condutor')">Consultar prazo</button></div></div>
+        <div class="card"><h3>Alteração de Dados na CNH</h3><p>Correções de nome, endereço etc.</p><div class="preco">R$ 109,90</div><div class="botoes"><button class="btn btn-contratar" onclick="abrirContratar('Alteração de Dados na CNH')">Contratar</button><button class="btn btn-prazo" onclick="consultarPrazo('alteracao')">Consultar prazo</button></div></div>
+        <div class="card"><h3>PID – Carteira Internacional</h3><p>Permissão Internacional para Dirigir.</p><div class="preco">R$ 149,90</div><div class="botoes"><button class="btn btn-contratar" onclick="abrirContratar('PID – Carteira Internacional')">Contratar</button><button class="btn btn-prazo" onclick="consultarPrazo('pid')">Consultar prazo</button></div></div>
+        <div class="card"><h3>Consulta de Pontuação</h3><p>Relatório de pontos e débitos.</p><div class="preco">R$ 39,90</div><div class="botoes"><button class="btn btn-contratar" onclick="abrirContratar('Consulta de Pontuação')">Contratar</button><button class="btn btn-prazo" onclick="consultarPrazo('pontuacao')">Consultar prazo</button></div></div>
+        <div class="card"><h3>Mudança de Categoria</h3><p>Ex.: B → C/D/E.</p><div class="preco">R$ 229,90</div><div class="botoes"><button class="btn btn-contratar" onclick="abrirContratar('Mudança de Categoria')">Contratar</button><button class="btn btn-prazo" onclick="consultarPrazo('categoria')">Consultar prazo</button></div></div>
+        <div class="card"><h3>Adição de Categoria</h3><p>Inclua nova categoria à sua CNH.</p><div class="preco">R$ 219,90</div><div class="botoes"><button class="btn btn-contratar" onclick="abrirContratar('Adição de Categoria')">Contratar</button><button class="btn btn-prazo" onclick="consultarPrazo('adicao')">Consultar prazo</button></div></div>
+        <div class="card"><h3>CNH Estrangeira → Brasileira</h3><p>Conversão conforme normas locais.</p><div class="preco">R$ 269,90</div><div class="botoes"><button class="btn btn-contratar" onclick="abrirContratar('CNH Estrangeira → Brasileira')">Contratar</button><button class="btn btn-prazo" onclick="consultarPrazo('estrangeira')">Consultar prazo</button></div></div>
+        <div class="card"><h3>Agendamento de Exame Toxicológico</h3><p>Para categorias C, D e E.</p><div class="preco">R$ 79,90</div><div class="botoes"><button class="btn btn-contratar" onclick="abrirContratar('Agendamento de Exame Toxicológico')">Contratar</button><button class="btn btn-prazo" onclick="consultarPrazo('toxico')">Consultar prazo</button></div></div>
+        <div class="card"><h3>Atualização de Endereço</h3><p>Atualize seus dados cadastrais.</p><div class="preco">R$ 89,90</div><div class="botoes"><button class="btn btn-contratar" onclick="abrirContratar('Atualização de Endereço')">Contratar</button><button class="btn btn-prazo" onclick="consultarPrazo('endereco')">Consultar prazo</button></div></div>
+        <div class="card"><h3>CNH Social (Consultoria)</h3><p>Orientação sobre programas estaduais.</p><div class="preco">R$ 79,90</div><div class="botoes"><button class="btn btn-contratar" onclick="abrirContratar('CNH Social (Consultoria)')">Contratar</button><button class="btn btn-prazo" onclick="consultarPrazo('social')">Consultar prazo</button></div></div>
+        <div class="card"><h3>Agendamento Exames Médico/Psicológico</h3><p>Organizamos suas etapas.</p><div class="preco">R$ 69,90</div><div class="botoes"><button class="btn btn-contratar" onclick="abrirContratar('Agendamento Exames Médico/Psicológico')">Contratar</button><button class="btn btn-prazo" onclick="consultarPrazo('exames')">Consultar prazo</button></div></div>
+        <div class="card"><h3>2ª Via de PID</h3><p>Reposição da sua PID.</p><div class="preco">R$ 119,90</div><div class="botoes"><button class="btn btn-contratar" onclick="abrirContratar('2ª Via de PID')">Contratar</button><button class="btn btn-prazo" onclick="consultarPrazo('pid2')">Consultar prazo</button></div></div>
+        <div class="card"><h3>Reemissão da PPD</h3><p>Permissão para Dirigir substitutiva.</p><div class="preco">R$ 129,90</div><div class="botoes"><button class="btn btn-contratar" onclick="abrirContratar('Reemissão da PPD')">Contratar</button><button class="btn btn-prazo" onclick="consultarPrazo('ppd')">Consultar prazo</button></div></div>
+        <div class="card"><h3>Regularização de Bloqueios</h3><p>Resolução de restrições administrativas.</p><div class="preco">R$ 159,90</div><div class="botoes"><button class="btn btn-contratar" onclick="abrirContratar('Regularização de Bloqueios')">Contratar</button><button class="btn btn-prazo" onclick="consultarPrazo('bloqueios')">Consultar prazo</button></div></div>
+        <div class="card"><h3>2ª Via CNH Digital (app)</h3><p>Suporte para emissão no app oficial.</p><div class="preco">R$ 69,90</div><div class="botoes"><button class="btn btn-contratar" onclick="abrirContratar('2ª Via CNH Digital (app)')">Contratar</button><button class="btn btn-prazo" onclick="consultarPrazo('cnhdigital')">Consultar prazo</button></div></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal: CONSULTAR PRAZO / PROCESSO -->
+  <div class="backdrop" id="backdrop-prazo" role="dialog" aria-modal="true" aria-labelledby="prazoTitulo">
+    <div class="modal">
+      <span class="close-x" onclick="fecharModal('backdrop-prazo')" aria-label="Fechar">×</span>
+      <h2 id="prazoTitulo"></h2>
+      <div id="prazoTexto"></div>
+      <div class="actions">
+        <button class="btn btn-cancelar" onclick="fecharModal('backdrop-prazo')">Fechar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: CONTRATAR (FORM) -->
+  <div class="backdrop" id="backdrop-contratar" role="dialog" aria-modal="true" aria-labelledby="contratarTitulo">
+    <div class="modal">
+      <span class="close-x" onclick="fecharModal('backdrop-contratar')" aria-label="Fechar">×</span>
+      <h2 id="contratarTitulo">Contratar Serviço</h2>
+      <form id="formContratar" onsubmit="enviarWhats(event)">
+        <div class="form-grid">
+          <div class="full">
+            <label for="servicoEscolhido">Serviço</label>
+            <input id="servicoEscolhido" name="servico" readonly />
+          </div>
+          <div>
+            <label for="nome">Nome completo</label>
+            <input id="nome" name="nome" required />
+          </div>
+          <div>
+            <label for="cpf">CPF</label>
+            <input id="cpf" name="cpf" inputmode="numeric" maxlength="14" placeholder="000.000.000-00" required />
+          </div>
+          <div>
+            <label for="cnh">Número da CNH</label>
+            <input id="cnh" name="cnh" inputmode="numeric" required />
+          </div>
+          <div>
+            <label for="validade">Validade da CNH</label>
+            <input id="validade" name="validade" type="date" required />
+          </div>
+          <div>
+            <label for="telefone">WhatsApp</label>
+            <input id="telefone" name="telefone" placeholder="(00) 00000-0000" required />
+          </div>
+          <div class="full">
+            <label for="email">E-mail</label>
+            <input id="email" name="email" type="email" placeholder="seuemail@exemplo.com" required />
+          </div>
+          <div class="full">
+            <label for="observacoes">Observações</label>
+            <textarea id="observacoes" name="observacoes" rows="3" placeholder="Detalhes adicionais, cidade/UF, urgência etc."></textarea>
+          </div>
+        </div>
+        <div class="actions">
+          <button type="button" class="btn btn-cancelar" onclick="fecharModal('backdrop-contratar')">Cancelar</button>
+          <button type="submit" class="btn btn-enviar">Enviar para WhatsApp</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2025 Assessoria CNH — Todos os direitos reservados • Atendimento via WhatsApp</p>
+  </footer>
+
+  <script>
+    const WHATSAPP_NUMBER = "555599826095";
+
+    function abrirWhatsappDireto(){
+      const texto = encodeURIComponent('Olá! Vim pelo site e quero falar com a Assessoria CNH.');
+      window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${texto}`,'_blank');
+    }
+
+    // Abrir modal de contratação com serviço preenchido
+    function abrirContratar(servico){
+      document.getElementById('servicoEscolhido').value = servico;
+      document.getElementById('backdrop-contratar').style.display = 'flex';
+      document.getElementById('nome').focus();
+    }
+
+    // Enviar dados do formulário para WhatsApp
+    function enviarWhats(e){
+      e.preventDefault();
+      const s = document.getElementById('servicoEscolhido').value;
+      const nome = document.getElementById('nome').value;
+      const cpf = document.getElementById('cpf').value;
+      const cnh = document.getElementById('cnh').value;
+      const validade = document.getElementById('validade').value;
+      const fone = document.getElementById('telefone').value;
+      const email = document.getElementById('email').value;
+      const obs = document.getElementById('observacoes').value;
+
+      const texto = `*Contratação de Serviço: ${s}*\n\n`+
+        `👤 Nome: ${nome}\nCPF: ${cpf}\n🪪 CNH: ${cnh}\n📅 Validade: ${validade}\n`+
+        `📱 WhatsApp: ${fone}\n✉️ E-mail: ${email}\n`+
+        `${obs?`📝 Observações: ${obs}\n`:''}`;
+
+      const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(texto)}`;
+      window.open(url,'_blank');
+    }
+
+    // Abrir modal de prazo/processo
+    function consultarPrazo(servico){
+      let titulo = ""; let html = "";
+      switch(servico){
+        case 'renovacao':
+          titulo = '📅 Prazo — Renovação de CNH';
+          html = `<p>⏱ <span class="prazo-medio">Prazo médio: 7 a 10 dias úteis</span></p>
+                  <ol class="etapas"><li>Agendamento no Detran e emissão de guias.</li><li>Exames médico e psicológico.</li><li>Conferência de documentos.</li><li>Emissão e entrega da CNH renovada.</li></ol>`;break;
+        case '2via':
+          titulo = '📄 Prazo — 2ª Via da CNH';
+          html = `<p>⏱ <span class="prazo-curto">Prazo médio: 5 a 8 dias úteis</span></p>
+                  <ol class="etapas"><li>Solicitação e pagamento de taxas.</li><li>Validação de dados.</li><li>Emissão e retirada/entrega.</li></ol>`;break;
+        case 'definitiva':
+          titulo = '✅ Prazo — CNH Definitiva';
+          html = `<p>⏱ <span class="prazo-medio">Prazo médio: 10 a 15 dias úteis</span></p>
+                  <ol class="etapas"><li>Protocolo e verificação de restrições.</li><li>Conferência de prazos/infrações da PPD.</li><li>Liberação e emissão da definitiva.</li></ol>`;break;
+        case 'reciclagem':
+          titulo = '🎓 Prazo — Curso de Reciclagem EAD';
+          html = `<p>⏱ <span class="prazo-longo">Prazo: até 30h de curso + 5 dias úteis</span></p>
+                  <ol class="etapas"><li>Matrícula e acesso à plataforma.</li><li>Conclusão das aulas e avaliação.</li><li>Homologação e restabelecimento do direito.</li></ol>`;break;
+        case 'ear':
+          titulo = '🚕 Prazo — Inclusão EAR';
+          html = `<p>⏱ <span class="prazo-curto">Prazo médio: 5 a 7 dias úteis</span></p>
+                  <ol class="etapas"><li>Protocolo do pedido.</li><li>Exame médico específico.</li><li>Inclusão da observação EAR na CNH.</li></ol>`;break;
+        case 'suspensa':
+          titulo = '⚠️ Prazo — Regularização CNH Suspensa';
+          html = `<p>⏱ <span class="prazo-longo">Prazo: 30 a 60 dias (varia por estado)</span></p>
+                  <ol class="etapas"><li>Análise do processo e notificações.</li><li>Curso de reciclagem.</li><li>Pedido de liberação e atualização do status.</li></ol>`;break;
+        case 'cassacao':
+          titulo = '🛡️ Prazo — Reabilitação (Cassação)';
+          html = `<p>⏱ <span class="prazo-longo">Prazo estimado: 45 a 90 dias</span></p>
+                  <ol class="etapas"><li>Orientação para exames/provas.</li><li>Agendamentos e taxas.</li><li>Provas e emissão da nova habilitação.</li></ol>`;break;
+        case 'multa':
+          titulo = '📑 Prazo — Recurso de Multa';
+          html = `<p>⏱ <span class="prazo-medio">Prazo: 15 a 30 dias por fase</span></p>
+                  <ol class="etapas"><li>Análise do auto e coleta de provas.</li><li>Elaboração e protocolo do recurso.</li><li>Acompanhamento até decisão.</li></ol>`;break;
+        case 'defesa':
+          titulo = '📝 Prazo — Defesa Prévia';
+          html = `<p>⏱ <span class="prazo-curto">Prazo: até 15 dias úteis</span></p>
+                  <ol class="etapas"><li>Leitura da notificação e prazos legais.</li><li>Montagem da defesa com documentos.</li><li>Protocolo no órgão competente.</li></ol>`;break;
+        case 'condutor':
+          titulo = '👤 Prazo — Indicação de Condutor';
+          html = `<p>⏱ <span class="prazo-curto">Prazo médio: 5 a 7 dias úteis</span></p>
+                  <ol class="etapas"><li>Preenchimento correto e assinatura.</li><li>Protocolo dentro do prazo legal.</li><li>Atualização dos pontos ao real condutor.</li></ol>`;break;
+        case 'alteracao':
+          titulo = '✍️ Prazo — Alteração de Dados na CNH';
+          html = `<p>⏱ <span class="prazo-curto">Prazo médio: 5 a 7 dias úteis</span></p>
+                  <ol class="etapas"><li>Apresentação de documentos comprobatórios.</li><li>Atualização cadastral no Detran.</li><li>Emissão de nova via.</li></ol>`;break;
+        case 'pid':
+          titulo = '🌎 Prazo — PID (Carteira Internacional)';
+          html = `<p>⏱ <span class="prazo-curto">Prazo médio: 3 a 7 dias úteis</span></p>
+                  <ol class="etapas"><li>Solicitação e taxas.</li><li>Conferência da CNH válida.</li><li>Emissão e disponibilização.</li></ol>`;break;
+        case 'pontuacao':
+          titulo = '📊 Prazo — Consulta de Pontuação';
+          html = `<p>⏱ <span class="prazo-curto">Prazo: até 24h úteis</span></p>
+                  <ol class="etapas"><li>Coleta dos dados do condutor.</li><li>Consulta nos sistemas.</li><li>Relatório e orientações.</li></ol>`;break;
+        case 'categoria':
+          titulo = '🚚 Prazo — Mudança de Categoria';
+          html = `<p>⏱ <span class="prazo-longo">Prazo médio: 30 a 45 dias</span></p>
+                  <ol class="etapas"><li>Exames (inclui toxicológico quando aplicável).</li><li>Curso/treinamento e provas.</li><li>Emissão da CNH com nova categoria.</li></ol>`;break;
+        case 'adicao':
+          titulo = '➕ Prazo — Adição de Categoria';
+          html = `<p>⏱ <span class="prazo-longo">Prazo médio: 30 a 45 dias</span></p>
+                  <ol class="etapas"><li>Matrícula e aulas.</li><li>Exames e provas.</li><li>Emissão da CNH atualizada.</li></ol>`;break;
+        case 'estrangeira':
+          titulo = '🌐 Prazo — CNH Estrangeira → Brasileira';
+          html = `<p>⏱ <span class="prazo-medio">Prazo: 20 a 35 dias</span></p>
+                  <ol class="etapas"><li>Análise de elegibilidade e documentos.</li><li>Protocolos e traduções juramentadas (se necessário).</li><li>Emissão conforme regras estaduais.</li></ol>`;break;
+        case 'toxico':
+          titulo = '🧪 Prazo — Exame Toxicológico (Agendamento)';
+          html = `<p>⏱ <span class="prazo-curto">Prazo: 1 a 3 dias úteis</span></p>
+                  <ol class="etapas"><li>Agendamento no laboratório credenciado.</li><li>Realização do exame.</li><li>Integração do resultado ao sistema.</li></ol>`;break;
+        case 'endereco':
+          titulo = '🏠 Prazo — Atualização de Endereço';
+          html = `<p>⏱ <span class="prazo-curto">Prazo médio: 3 a 7 dias úteis</span></p>
+                  <ol class="etapas"><li>Comprovante de residência.</li><li>Atualização cadastral.</li><li>Emissão de nova via (se aplicável).</li></ol>`;break;
+        case 'social':
+          titulo = '🤝 Prazo — CNH Social (Consultoria)';
+          html = `<p>⏱ <span class="prazo-medio">Prazo: conforme edital do programa</span></p>
+                  <ol class="etapas"><li>Verificação de requisitos.</li><li>Inscrição orientada.</li><li>Acompanhamento das etapas.</li></ol>`;break;
+        case 'exames':
+          titulo = '🩺 Prazo — Agendamento Médico/Psicológico';
+          html = `<p>⏱ <span class="prazo-curto">Prazo: 1 a 5 dias úteis</span></p>
+                  <ol class="etapas"><li>Seleção de clínica credenciada.</li><li>Agendamento no melhor horário.</li><li>Confirmação e orientações.</li></ol>`;break;
+        case 'pid2':
+          titulo = '🌎 Prazo — 2ª Via de PID';
+          html = `<p>⏱ <span class="prazo-curto">Prazo: 3 a 7 dias úteis</span></p>
+                  <ol class="etapas"><li>Solicitação com dados da PID anterior.</li><li>Validação e pagamento.</li><li>Emissão e entrega/retirada.</li></ol>`;break;
+        case 'ppd':
+          titulo = '🪪 Prazo — Reemissão da PPD';
+          html = `<p>⏱ <span class="prazo-medio">Prazo: 7 a 12 dias úteis</span></p>
+                  <ol class="etapas"><li>Verificação de elegibilidade.</li><li>Emissão de taxas e protocolo.</li><li>Liberação e entrega.</li></ol>`;break;
+        case 'bloqueios':
+          titulo = '🔒 Prazo — Regularização de Bloqueios';
+          html = `<p>⏱ <span class="prazo-medio">Prazo: 10 a 20 dias úteis</span></p>
+                  <ol class="etapas"><li>Diagnóstico da restrição.</li><li>Atendimento às exigências.</li><li>Baixa do bloqueio e atualização.</li></ol>`;break;
+        case 'cnhdigital':
+          titulo = '📱 Prazo — 2ª Via CNH Digital (app)';
+          html = `<p>⏱ <span class="prazo-curto">Prazo: até 24h úteis</span></p>
+                  <ol class="etapas"><li>Validação no gov.br.</li><li>Emissão dentro do app.</li><li>Suporte para download e uso.</li></ol>`;break;
+      }
+      document.getElementById('prazoTitulo').innerText = titulo;
+      document.getElementById('prazoTexto').innerHTML = html;
+      document.getElementById('backdrop-prazo').style.display = 'flex';
+    }
+
+    // Fechar modais
+    function fecharModal(id){ document.getElementById(id).style.display='none'; }
+
+    // Acessibilidade: fechar com ESC
+    document.addEventListener('keydown', (e)=>{
+      if(e.key==='Escape'){
+        fecharModal('backdrop-prazo');
+        fecharModal('backdrop-contratar');
+      }
+    });
+  </script>
+</body>
+</html>
